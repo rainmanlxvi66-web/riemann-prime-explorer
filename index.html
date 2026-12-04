@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riemann Prime Explorer</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><meta name="theme-color" content="#3c3489">
+<style>
+:root{--bg:#fafaf8;--card:#fff;--tx:#1c1c1a;--mu:#666;--ac:#534ab7;--b:#ddd;--c2:#d85a30;--c3:#1d9e75}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--card:#222220;--tx:#eee;--mu:#aaa;--ac:#afa9ec;--b:#3a3a37}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--tx);padding-bottom:76px}
+main{max-width:640px;margin:auto;padding:12px}h1{font-size:20px}h2{font-size:17px;margin:0 0 6px}
+.card,details{background:var(--card);border:1px solid var(--b);border-radius:12px;padding:12px;margin:10px 0}
+canvas{width:100%;height:230px;display:block}input[type=range],input[type=search]{width:100%}input[type=search]{padding:10px;font:inherit}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--b)}
+nav button{flex:1;border:0;background:none;color:var(--mu);padding:16px 2px;font:inherit;font-size:14px}nav .on{color:var(--ac);font-weight:600}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:10px;border-radius:8px;border:1px solid var(--b);background:none;color:var(--tx);font:inherit}
+.ok{border-color:var(--c3);border-width:3px}.no{border-color:var(--c2);border-width:3px}.mu{color:var(--mu);font-size:14px}summary{font-weight:600}
+</style></head><body><main><h1>Riemann Prime Explorer</h1><div id="view"></div></main><nav id="nav"></nav>
+<script src="math.js"></script><script src="app.js"></script></body></html>

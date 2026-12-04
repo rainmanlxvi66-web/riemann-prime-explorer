@@ -1,2 +1,8 @@
-# riemann-prime-explorer
-Features  • Graphs: prime counts against two estimates, and zeta zeros on the critical line, with sliders. • Swap: the classic equivalence (the Riemann hypothesis as a limit on a prime-sum error), plus a graph of inert primes. • Map, quiz and glossary: a tap-to-open concept path, 6 questions with saved progress, and 10 searchable terms.
+# Riemann Prime Explorer
+Mobile web app (installable, works offline) for students: prime and zeta graphs, the "swap the puzzle" idea, concept map, quiz with progress, glossary.
+
+Run locally: `python3 -m http.server`, then open http://localhost:8000.
+
+Publish: Settings > Pages > Source: GitHub Actions. Private repos need a paid GitHub plan for Pages.
+
+The inert-prime graph is a teaching toy, not the sum used in the 2026 proof.
